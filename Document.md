@@ -1,6 +1,6 @@
 # Slash Command
 
-### Current week number link
+### Current week number link: `[[yyyy/Ww]]`
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/e589a1fe-faa4-4af7-9e25-787a77601849)
 
@@ -13,7 +13,15 @@
 
 - example: `[[2023/08/23]] *10:00*`
 
-### Current day of the week
+### Current day of the week (Localize)
 
-- example: `*Wednesday*`
+- like: `*Wednesday*`
   > Localize day of the week
+
+### Current month: `[[yyyy/MM]]`
+
+- like `[[2023/08]]` 
+
+### Current year: `[[yyyy]]`
+
+- like `[[2023]]`

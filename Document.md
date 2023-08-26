@@ -9,7 +9,7 @@
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/a8c4b1cd-5670-4faf-bc34-54013d74c79c)
 
-### Current date and time
+### Current date and time: `[[(user date format)]] *HH:mm*`
 
 - example: `[[2023/08/23]] *10:00*`
 

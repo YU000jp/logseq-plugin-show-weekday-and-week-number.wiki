@@ -22,6 +22,18 @@
 
 - like `[[2023/08]]` 
 
+### Next month: `[[yyyy/MM]]` 🆕
+
+- like `[[2023/09]]`
+
+### A year later: `[[yyyy/MM]]` 🆕
+
+- like `[[2024/08]]`
+
 ### Current year: `[[yyyy]]`
 
 - like `[[2023]]`
+
+### Next year: `[[yyyy]]` 🆕
+
+- like `[[2024]]`

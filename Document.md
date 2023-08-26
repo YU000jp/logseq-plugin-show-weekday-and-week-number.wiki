@@ -1,6 +1,6 @@
 # Slash Command
 
-### Current week number link: `[[yyyy/Ww]]`
+### Current week number link: `[[yyyy/Ww]]` | Next wee number link: `[[yyyy/Ww]]`
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/e589a1fe-faa4-4af7-9e25-787a77601849)
 

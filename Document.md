@@ -1,11 +1,11 @@
 # Slash Command
 
-### Current week number link: `[[yyyy/Ww]]` | Next wee number link: `[[yyyy/Ww]]`
+### Current week number link: `[[yyyy/Ww]]`
+- like `[[2023-W35]]`
+### Next wee number link: `[[yyyy/Ww]]`
+- like `[[2023-W36]]`
 
-  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/e589a1fe-faa4-4af7-9e25-787a77601849)
-
-### Create Week number list of this year
-- Or `Create Week number list of next year `
+### Create Week number list of this year (or next year)
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/a8c4b1cd-5670-4faf-bc34-54013d74c79c)
 

@@ -1,5 +1,5 @@
 - Week number format: select
-  > Week numbers differ between like `US format`(America) and `ISO format`(Europe) when transitioning across years.
+  > Week numbers differ between like `US format`(America) and `ISO format`(Europe) when transitioning across years. [document](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/wiki/Week-number-format)
   - `US format`
   - `ISO(EU) format` default
   - `Japanese format`

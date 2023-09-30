@@ -1,8 +1,13 @@
-- Week number format: select
+- Week number calculation (across years): select
   > Week numbers differ between like `US format`(America) and `ISO format`(Europe) when transitioning across years. [document](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/wiki/Week-number-format)
   - `US format`
   - `ISO(EU) format` default
-  - `Japanese format`
+  - `Japanese format`⚠️
+- Journal boundaries only, Week start (Unset: by the selected format)
+  - `unset`
+  - `Sunday`
+  - `Monday`
+  - `Saturday`
 - **Day of the week**, Select language Localize(:default) or English(:en): select
   - `default` default
   - `en`
@@ -29,7 +34,7 @@
   - `true` default
   - `false`
 
-## Behind journal title ~~/ Localize journal link~~
+## Behind journal title
 
 - Enable relative time: toggle
   - `true` default
@@ -44,9 +49,15 @@
 - Use also on journals: toggle
   - `true` default
   - `false`
-- If no page found, create the journal page: toggle
-  - `true`
-  - `false` default
+- If no page found, not create page (before today): toggle
+  - `true` default
+  - `false`
+- Open future page: toggle
+  - `true` default
+  - `false`
+- Show month: toggle
+  - `true` default
+  - `false`
 
  ## Weekly Journal
  

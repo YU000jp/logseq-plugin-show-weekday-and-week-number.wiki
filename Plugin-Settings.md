@@ -27,15 +27,19 @@
   - `true`
   - `false` default
   > Enabling this setting conceals the year representation in the date format. For instance, 2023-W30 displays as W30. Typically, the notation of week numbers follows the rules based on ISO 8601. The reason for distinguishing the year is that the first week of a year might be included in the last week of the previous year. Only in such cases does it display as 2023-W53.
+- Show settings button: toggle
+  - `true` default
+  - `false`
+- Highlight color (single page): color
+  - default-color: `#f59e0b`
+- Highlight color (today): color
+  - default: `#22c55e`
 - Show week number of the year or month (unit): select
   - `Year` default
   - `Month`
 - Coloring to the word of Saturday or Sunday: toggle
   - `true` default
   - `false`
-
-## Behind journal title
-
 - Enable relative time: toggle
   - `true` default
   - `false`
@@ -49,6 +53,9 @@
 - Use also on journals: toggle
   - `true` default
   - `false`
+- Use also on Weekly Journal: toggle
+  - `true` default
+  - `false`
 - If no page found, not create page (before today): toggle
   - `true` default
   - `false`
@@ -56,6 +63,9 @@
   - `true` default
   - `false`
 - Show month: toggle
+  - `true` default
+  - `false`
+- Journal boundaries, Show week number (calculate from the date of Monday): toggle
   - `true` default
   - `false`
 
@@ -75,14 +85,14 @@
 - Convert the day of the week in the "This Week" section into links.: toggle
   - `true`
   - `false` default
-- Weekly Journal, `This Week` section position 🆕 [#96](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/96)
+- `This Week` section position 🆕 [#96](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/96)
   - `top` default
   - `bottom`
-- Weekly Journal, Page-tags type 🆕 [#93](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/93)
-- `yyyy, yyyy/MM, yyyy-Ww, yyyy-Ww` default
-- `yyyy, yyyy-Ww, yyyy-Ww`
-- `yyyy-Ww, yyyy-Ww`
-- `unset`
+- Page-tags type 🆕 [#93](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/93)
+  - `yyyy, yyyy/MM, yyyy-Ww, yyyy-Ww` default
+  - `yyyy, yyyy-Ww, yyyy-Ww`
+  - `yyyy-Ww, yyyy-Ww`
+  - `unset`
 
 ## Localize journal title 🆙
 

@@ -21,7 +21,7 @@
 - A year later: `[[yyyy/MM]]` 🆕
 > like `[[2024/08]]`
 
-- Create Week number list of this year (or next year)
+- `Create Week number list of this year` (or next year)
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/a8c4b1cd-5670-4faf-bc34-54013d74c79c)
 

@@ -9,9 +9,6 @@
 
 ## Behind journal title
 
-- Enable the day of week: toggle
-  - `true` default
-  - `false`
 - Day of the week long or short: select
   - `long` default
   - `short`
@@ -32,6 +29,12 @@
   - `true` default
   - `false`
 - Enable relative time: toggle
+  - `true` default
+  - `false`
+- Enable the day of week: toggle
+  - `true` default
+  - `false`
+- Localize journal title, If the day of the week is included in user date format, localize the day of the week in the date link: toggle [#68](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/68)
   - `true` default
   - `false`
  
@@ -93,9 +96,3 @@
   - `yyyy, yyyy-Ww, yyyy-Ww`
   - `yyyy-Ww, yyyy-Ww`
   - `unset`
-
-## Localize journal title
-
-- If the day of the week is included in user date format, localize the day of the week in the date link: toggle [#68](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/68)
-  - `true` default
-  - `false`

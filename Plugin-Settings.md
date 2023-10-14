@@ -7,7 +7,7 @@
   - `default` default
   - `en`
 
-## Behind journal title
+## Behind Journal Title
 
 - Day of the week long or short: select
   - `long` default
@@ -38,7 +38,7 @@
   - `true` default
   - `false`
  
-## Journal boundaries
+## Journal Boundaries
 
 - Enable feature: toggle
   > Show the boundaries of days before and after the day on the single journal page

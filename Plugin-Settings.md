@@ -3,11 +3,6 @@
   - `US format`
   - `ISO(EU) format` default
   - `Japanese format`⚠️
-- Journal boundaries only, Week start (Unset: by the selected format)
-  - `unset`
-  - `Sunday`
-  - `Monday`
-  - `Saturday`
 - **Day of the week**, Select language Localize(:default) or English(:en): select
   - `default` default
   - `en`
@@ -30,10 +25,6 @@
 - Show settings button: toggle
   - `true` default
   - `false`
-- Highlight color (single page): color
-  - default-color: `#f59e0b`
-- Highlight color (today): color
-  - default: `#22c55e`
 - Show week number of the year or month (unit): select
   - `Year` default
   - `Month`
@@ -56,6 +47,10 @@
 - Use also on Weekly Journal: toggle
   - `true` default
   - `false`
+- Highlight color (single page): color
+  - default-color: `#f59e0b`
+- Highlight color (today): color
+  - default: `#22c55e`
 - If no page found, not create page (before today): toggle
   - `true` default
   - `false`
@@ -65,7 +60,12 @@
 - Show month: toggle
   - `true` default
   - `false`
-- Journal boundaries, Show week number (calculate from the date of Monday): toggle
+- Week start (Unset: by the selected format)
+  - `unset`
+  - `Sunday`
+  - `Monday`
+  - `Saturday`
+- Show week number (calculate from the date of Monday): toggle
   - `true` default
   - `false`
 
@@ -94,7 +94,7 @@
   - `yyyy-Ww, yyyy-Ww`
   - `unset`
 
-## Localize journal title 🆙
+## Localize journal title
 
 - If the day of the week is included in user date format, localize the day of the week in the date link: toggle [#68](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/68)
   - `true` default

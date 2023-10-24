@@ -63,7 +63,7 @@
 - Show month: toggle
   - `true` default
   - `false`
-- Week start (Unset: by the selected format)
+- Week start (Unset: by the selected format): select
   - `unset`
   - `Sunday`
   - `Monday`
@@ -78,21 +78,24 @@
   > Enable the link and function. If there is no content available on a page with a week number like `2023-W25`, a template will be inserted.
   - `true` default
   - `false`
-- Template name: input
-  - default: blank
-- Set page tag (Add to tags property): input
-  - default: blank
-- Enable "This Week" section: toggle [#55](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/55)
-  - `true` default
-  - `false`
-- Convert the day of the week in the "This Week" section into links.: toggle
-  - `true`
-  - `false` default
-- `This Week` section position 🆕 [#96](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/96)
-  - `top` default
-  - `bottom`
-- Page-tags type 🆕 [#93](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/93)
+- Page-tags type: select 🆕 [#93](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/93)
   - `yyyy, yyyy/MM, yyyy-Ww, yyyy-Ww` default
   - `yyyy, yyyy-Ww, yyyy-Ww`
   - `yyyy-Ww, yyyy-Ww`
   - `unset`
+- Set page tag (Add to tags property): input
+  - default: blank
+- Template name: input
+  - default: blank
+- Enable "This Week" section: toggle [#55](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/55)
+  - `true` default
+  - `false`
+- Enable embedding for each journal: toggle
+  - `true`
+  - `false` default
+- Convert the day of the week in the "This Week" section into links.: toggle
+  - `true`
+  - `false` default
+- `This Week` section position: toggle 🆕 [#96](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/issues/96)
+  - `top` default
+  - `bottom`

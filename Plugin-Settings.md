@@ -50,6 +50,9 @@
 - Use also on Weekly Journal: toggle
   - `true` default
   - `false`
+- Show boundaries on bottom: toggle
+  - `true`
+  - `false` default
 - Highlight color (single page): color
   - default-color: `#f59e0b`
 - Highlight color (today): color

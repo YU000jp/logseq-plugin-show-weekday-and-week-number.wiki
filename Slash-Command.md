@@ -1,8 +1,8 @@
 # Week-Number
 
-- `/Current week number link: [[yyyy/Ww]]`
+- `/Current week number link`
 > like `[[2023-W35]]`
-- `/Next week number link: [[yyyy/Ww]]`
+- `/Next week number link`
 > like `[[2023-W36]]`
 
 # Year
@@ -29,7 +29,7 @@
 
 - `/Current date and time: [[(user date format)]] *HH:mm*`
 
-> like: `[[2023/08/23]] *10:00*`
+> like: `[[2023/08/23]] *10:00*`# 
 
 - `/Current day of the week (Localize)`
 

@@ -11,8 +11,7 @@ Sample:
 - This can be changed in the plugin settings and there are several patterns available. There are options to display the day of the week or a day of the week link, as well as an option to place an embed instead of a date link.
 - By expanding the page embed at the bottom right of the screen, you can edit and view each journal without moving pages. This is a different option than Open in Sidebar.
 
-  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/d14f624b-b64f-4302-a1c9-e4d74ef66242)
-
+  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/c29acade-57f2-4e2a-9c52-8fc3ff79ecbb)
 
 New feature:
 

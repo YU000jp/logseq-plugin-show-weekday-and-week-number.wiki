@@ -30,6 +30,20 @@ Sample:
 - Include rendering in template
      - [Full house Templates plugin](https://github.com/stdword/logseq13-full-house-plugin) ([How to call day.js function to get ISO week number? #31](https://github.com/stdword/logseq13-full-house-plugin/discussions/31))
 
+---
+
+🆕 New feature:
+
+### Headline
+
+- For each journal, enter a value for the "headline" property and it will be added to the table. Like `headline:: It was a very hot day today.`
+- This is a function for summarizing the day. In addition to text, you can also reference, embed, and place images.
+  > Note: The table will expand, so be careful. Editing is not possible within the table.
+
+  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/560aa50f-32cf-4860-91e8-f26691a6f8e0)
+
+---
+
 ### "This Week" section
 
 - It is a link to access the dates of that week, but if you nest it, it will be valid as a reference. Also worth noting is that tooltips appear on hover.
@@ -41,13 +55,3 @@ Sample:
 - By expanding the page embed at the bottom right of the screen, you can edit and view each journal without moving pages. This is a different option than Open in Sidebar.
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/c29acade-57f2-4e2a-9c52-8fc3ff79ecbb)
-
-🆕 New feature:
-
-### Headline
-
-- For each journal, enter a value for the "headline" property and it will be added to the table. Like `headline:: It was a very hot day today.`
-- This is a function for summarizing the day. In addition to text, you can also reference, embed, and place images.
-  > Note: The table will expand, so be careful. Editing is not possible within the table.
-
-  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/560aa50f-32cf-4860-91e8-f26691a6f8e0)

@@ -40,7 +40,7 @@ Sample:
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/c29acade-57f2-4e2a-9c52-8fc3ff79ecbb)
 
-New feature:
+🆕 New feature:
 
 ### Headline
 

@@ -31,6 +31,20 @@
 - テンプレートにレンダリングを含めるには
      - [Full house Templates plugin](https://github.com/stdword/logseq13-full-house-plugin) ([ISO週番号を取得するためにday.js関数を呼び出す方法? #31](https://github.com/stdword/logseq13-full-house-plugin/discussions/31))
 
+---
+
+🆕 新機能:
+
+### ヘッドライン
+
+- 各ジャーナルに「ヘッドライン」プロパティの値を入力すると、テーブルに追加されます。`headline:: 今日は非常に暑い日でした。` のように。
+- これはその日の要約をするための機能です。テキストだけでなく、参照、埋め込み、画像を配置することもできます。
+> 注: テーブルが拡大されるので注意してください。また、テーブル内での編集はできません。
+
+![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/560aa50f-32cf-4860-91e8-f26691a6f8e0)
+
+---
+
 ### 「この週」セクション
 
 - その週の日付にアクセスするリンクですが、ネストすると参照として有効になります。また、ホバー時にツールチップが表示されることも覚えておいてください。
@@ -42,13 +56,3 @@
 - 画面右下のページ埋め込みを展開すると、ページを移動せずに各ジャーナルを編集および表示できます。これは、サイドバーで開くオプションとは異なります。
 
 ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/c29acade-57f2-4e2a-9c52-8fc3ff79ecbb)
-
-🆕 新機能:
-
-### ヘッドライン
-
-- 各ジャーナルに「ヘッドライン」プロパティの値を入力すると、テーブルに追加されます。`headline:: 今日は非常に暑い日でした。` のように。
-- これはその日の要約をするための機能です。テキストだけでなく、参照、埋め込み、画像を配置することもできます。
-> 注: テーブルが拡大されるので注意してください。また、テーブル内での編集はできません。
-
-![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/560aa50f-32cf-4860-91e8-f26691a6f8e0)

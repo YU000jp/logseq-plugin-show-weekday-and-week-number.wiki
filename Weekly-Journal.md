@@ -21,7 +21,7 @@ Sample:
 - In Logseq, create a template block under a page as you normally would.
   > Right-click on the bullet point "・" and select "Make a Template" from the context menu.
 - In plugin settings, set the template name.
-- If there is no content available on a page with a week number like `[[2023-W25]]`, a template will be inserted. In plugin settings, set the template name.
+- If there is no content available on a page with a week number like `[[2023-W25]]`, a template will be inserted.
 
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/71b3d421-c09c-41a9-aafc-0277dcdcebf8)
 

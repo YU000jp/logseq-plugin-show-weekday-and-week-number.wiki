@@ -46,12 +46,6 @@ Sample:
 
 ### "This Week" section
 
-- It is a link to access the dates of that week, but if you nest it, it will be valid as a reference. Also worth noting is that tooltips appear on hover.
-- This can be changed in the plugin settings and there are several patterns available. There are options to display the day of the week or a day of the week link, as well as an option to place an embed instead of a date link.
-- When open the section block itself in the sidebar, you'll see simple mini-journals.
+🚧(Under construction)
 
-  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/a8aaebb9-bfaf-4c0e-8978-1a0724c760df)
-
-- By expanding the page embed at the bottom right of the screen, you can edit and view each journal without moving pages. This is a different option than Open in Sidebar.
-
-  ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/c29acade-57f2-4e2a-9c52-8fc3ff79ecbb)
+- Enabling the page embed option allows you to view and edit the pages for each day of the week without having to navigate away from the page.

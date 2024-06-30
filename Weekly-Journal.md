@@ -44,6 +44,8 @@ Sample:
 
 ---
 
+🆙 Update feature:
+
 ### "This Week" section
 
 🚧(Under construction)

@@ -26,7 +26,7 @@ Sample:
   ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/71b3d421-c09c-41a9-aafc-0277dcdcebf8)
 
 - Inserting [Advanced queries](https://hub.logseq.com/features/av5LyiLi5xS7EFQXy4h4K8/getting-started-with-advanced-queries/8xwSRJNVKFJhGSvJUxs5B2) into the template increases flexibility.
-  > Note: It is difficult to calculate the week number, date, day of the week, etc. If you have any good suggestions, we'll accept them in the Discussions. Like "Headline", it is possible to have queries built in when generating a page.
+  > Note: It is difficult to calculate the week number, date, day of the week, etc. If you have any good suggestions, we'll accept them in the Discussions. Like "Headline", it is possible to have queries built in when generating a page. One other possible way would be to specify some sort of dynamic variable in the template.
 - Include rendering in template
      - [Full house Templates plugin](https://github.com/stdword/logseq13-full-house-plugin) ([How to call day.js function to get ISO week number? #31](https://github.com/stdword/logseq13-full-house-plugin/discussions/31))
 

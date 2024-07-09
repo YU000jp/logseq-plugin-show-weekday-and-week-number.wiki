@@ -27,7 +27,7 @@
 ![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/71b3d421-c09c-41a9-aafc-0277dcdcebf8)
 
 - テンプレートに[高度なクエリ](https://hub.logseq.com/features/av5LyiLi5xS7EFQXy4h4K8/getting-started-with-advanced-queries/8xwSRJNVKFJhGSvJUxs5B2)を挿入することで柔軟性が増します。
-> 注: 週番号、日付、曜日などの計算は困難です。良い提案があれば、Discussionsで受け付けています。「ヘッドライン」のように、ページを生成する際にクエリを組み込むことが可能です。
+> 注: 週番号、日付、曜日などの計算は困難です。良い提案があれば、Discussionsで受け付けています。「ヘッドライン」のように、ページを生成する際にクエリを組み込むことが可能です。また、テンプレートに対して動的変数を適用する方法も考えられます。
 - テンプレートにレンダリングを含めるには
      - [Full house Templates plugin](https://github.com/stdword/logseq13-full-house-plugin) ([ISO週番号を取得するためにday.js関数を呼び出す方法? #31](https://github.com/stdword/logseq13-full-house-plugin/discussions/31))
 

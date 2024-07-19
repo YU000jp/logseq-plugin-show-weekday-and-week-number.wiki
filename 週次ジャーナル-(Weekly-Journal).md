@@ -49,8 +49,10 @@
 
 ### 「This Week」セクション
 
-🚧(工事中)
+![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/7ddc5403-36fe-4c9b-b28c-1c6700e461d1)
 
 - ページ埋め込みオプションを有効にすると、移動せずに各曜日のページを表示および編集操作できます。
+- これは1週間のワークスペースとして役立ちます。週次ジャーナルから、または日付をまたいで、箇条書きブロックをドラッグすることができます。
+> ⚠️Linked References が表示できません。
 
-![image](https://github.com/YU000jp/logseq-plugin-show-weekday-and-week-number/assets/111847207/7ddc5403-36fe-4c9b-b28c-1c6700e461d1)
+🚧(工事中)

@@ -48,6 +48,10 @@ Sample:
 
 ### "This Week" section
 
-🚧(Under construction)
+![image](https://github.com/user-attachments/assets/8b182590-f525-4839-8657-e7306cff0bd3)
 
 - Enabling the page embed option allows you to view and edit the pages for each day of the week without having to navigate away from the page.
+- This is a weekly workspace. Blocks can be dragged from the Weekly Journal or across dates.
+> ⚠️Linked References cannot be displayed.
+
+🚧(Under construction)

@@ -7,18 +7,18 @@
 
 # Year
 
-- `/Current year: [[yyyy]]`
+- `/Current year`
 > like `[[2023]]`
-- `/Next year: [[yyyy]]` 🆕
+- `/Next year` 🆕
 > like `[[2024]]`
 
 # Weekly Journal
 
-- `/Current month: [[yyyy/MM]]`
+- `/Current month`
 > like `[[2023/08]]` 
-- `/Next month: [[yyyy/MM]]` 🆕
+- `/Next month` 
 > like `[[2023/09]]`
-- `/A year later: [[yyyy/MM]]` 🆕
+- `/A year later`
 > like `[[2024/08]]`
 
 - `/Create Week number list of this year` (or `next year`)
